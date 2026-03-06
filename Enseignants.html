@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enseigenants</title>
+    <link rel="stylesheet" href="css/Style.css">
+</head>
+<body>
+    <header class="home enseignants-header">
+        <div class="menu">
+            <div class="logo">
+                <img src="image/logo.png" alt="Université Thomas Sankara">
+            </div>
+            <button class="menu-toggle" aria-label="Ouvrir le menu">
+            ☰
+            </button>
+            <ul class="links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="Filière.html">Filière</a></li>
+                <li><a href="Enseignants.html" class="active">Enseignants</a></li>
+                <li><a href="Emploi_du_temps.html">Emploi Du Temps</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <section class="hero-enseignants">
+            <div class="container">
+                <h1>Notre Équipe Pédagogique</h1>
+                <p>Découvrez nos enseignants-chercheurs experts</p>
+            </div>
+        </section>
+        <section class="filtres-enseignants">
+            <div class="container">
+                <h2>Filtrer les enseignants</h2>
+                <div class="filtres-buttons">
+                    <button class="filtre-btn active" data-filtre = "tous">Tous</button>
+                    <button class="filtre-btn" data-filtre = "professeur">Professeurs</button>
+                    <button class="filtre-btn" data-filtre = "maitre">Maîtres de Conférences</button>
+                    <button class="filtre-btn" data-filtre = "quantique">Physique Quantique</button>
+                    <button class="filtre-btn" data-filtre = "astrophysique">Astrophysique</button>
+                </div>
+            </div>
+        </section>
+        <section class="grille-enseignants">
+            <div class="container">
+                <div class="liste-enseignants">
+                    <div class="carte-enseignant" data-grade="professeur" data-matiere="quantique">
+                        <div class="carte-header">Professeurs</div>
+                        <img src="image/marie.avif" alt="Dr. Marie">
+                        <h3>Dr. Marie </h3>
+                        <p>Professeur en Physique Quantique</p>
+                        <ul>
+                            <li>Mécanique Quantique</li>
+                            <li>Physique Moderne</li>
+                        </ul>
+                        <p class="email">marie.pro@gmail.com</p>
+                        <p class="recherche">Domaines de recherche : Information quantique</p>
+                    </div>
+                    <div class="carte-enseignant"data-grade="professeur" data-matiere="astrophysique" >
+                        <div class="carte-header">Professeurs</div>
+                        <img src="image/bonkoungou.jpg" alt="Dr. Bonkoungou">
+                        <h3>Dr. Bonkoungou</h3>
+                        <p>Professeur d'Astrophysique</p>
+                        <ul>
+                            <li>Cosmologie</li>
+                            <li>Astrophysique observationnelle</li>
+                        </ul>
+                        <p class="email">bonkoungou@gmail.com</p>
+                        <p class="recherche">Domaines de recherche :Matière noire, Formation des galaxies</p>
+                    </div>
+                    <div class="carte-enseignant"data-grade="maitre" data-matiere="Conférences" >
+                        <div class="carte-header">Maître</div>
+                        <img src="image/enseignant3.jpg" alt="Dr koussoube">
+                        <h3>Dr koussoube</h3>
+                        <p>Maître de Conférences</p>
+                        <ul>
+                            <li>Science des matériaux</li>
+                            <li> Nanotechnologies</li>
+                        </ul>
+                        <p class="email">koussoube@gmail.com</p>
+                        <p class="recherche">Domaines de recherche :Matériaux intelligents, Énergie solaire</p>
+                    </div>
+                    <div class="carte-enseignant" data-grade="assistant" data-matiere="TD Mécanique">
+                        <div class="carte-header">Chargé de TD en Mécanique</div>
+                        <img src="image/image4.jpg" alt="Dr Dabiré">
+                        <h3>Dr Dabiré</h3>
+                        <p>Chargé de TD</p>
+                        <ul>
+                            <li>Mécanique du solide</li>
+                            <li>Résistance des matériaux</li>
+                        </ul>
+                        <p class="email">Dabiré@gmail.com</p>
+                        <p class="recherche">Domaines de recherche :Dynamique des structures</p>
+                    </div>
+                    <div class="carte-enseignant"data-grade="professeur" data-matiere="Énergétique" >
+                        <div class="carte-header">Professeur</div>
+                        <img src="image/image5.jpg" alt="Dr Patricia">
+                        <h3>Dr Patricia</h3>
+                        <p>Professeur en Énergétique</p>
+                        <ul>
+                            <li>Thermodynamique</li>
+                            <li>Énergies renouvelables</li>
+                        </ul>
+                        <p class="email">patricia@gmail.com</p>
+                        <p class="recherche">Domaines de recherche :Stockage énergétique, Smart grids</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+     <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="image/logo.png" alt="Université Thomas Sankara">
+                    <h3>Université Thomas Sankara</h3>
+                </div>
+                <p>Département de Physique<br>Excellence académique depuis 2010</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Liens rapides</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="Filière.html">Filières</a></li>
+                    <li><a href="Enseignants.html">Enseignants</a></li>
+                    <li><a href="Emploi_du_temps.html">Emploi du temps</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <div class="contact-info">
+                    <p> sabdougani@gmail.com</p>
+                    <p> +226 67654005</p>
+                    <p> Université Thomas Sankara</p>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Suivez-nous</h4>
+                <div class="social-links">
+                    <a href="#"> Facebook</a>
+                    <a href="#"> linkeedln</a>
+                    <a href="#"> Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Université Thomas Sankara - Tous droits réservés</p>
+        </div>
+    </footer> 
+</body>
+</html>

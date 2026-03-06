@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emploi du temps</title>
+    <link rel="stylesheet" href="css/Style.css">
+</head>
+<body>
+    <header class="home enseignants-header">
+        <div class="menu">
+            <div class="logo">
+                <img src="image/logo.png" alt="Université Thomas Sankara">
+            </div>
+            <button class="menu-toggle" aria-label="Ouvrir le menu">
+            ☰
+            </button>
+            <ul class="links" id="main-links">
+                <li><a href="index.html" >Accueil</a></li>
+                <li><a href="Filière.html">Filière</a></li>
+                <li><a href="Enseignants.html">Enseignants</a></li>
+                <li><a href="Emploi_du_temps.html" class="active">Emploi Du Temps</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <h1>Emploi du temps - Licence 1 Physique</h1>
+        <div class="filtres">
+            <button id="Tous">Tous les cours</button>
+            <button id="Matin">Cours du matin</button>
+            <button id="aprem">Cours de l’après-midi</button>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Lundi</th>
+                    <th>Mardi</th>
+                    <th>Mercredi</th>
+                    <th>Jeudi</th>
+                    <th>Vendredi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>8h à 10h</td>
+                    <td data-periode="matin"> Mécanique du point</td>
+                    <td data-periode="matin"> Mathématiques</td>
+                    <td data-periode="matin"> TP Mécanique</td>
+                    <td data-periode="matin"> Optique géométrique</td>
+                    <td data-periode="matin"> Langues</td>
+                </tr>
+                <tr>
+                    <td>10h à 12h</td>
+                    <td data-periode="matin"> Électromagnétisme </td>
+                    <td data-periode="matin"> TP Optique </td>
+                    <td data-periode="matin"> Mathématiques appliquées</td>
+                    <td data-periode="matin"> Mécanique des fluides </td>
+                    <td data-periode="matin"> Méthodologie scientifique </td>
+                </tr>
+                <tr>
+                    <td>12h à 14h</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                </tr>
+                <tr>
+                    <td>14h–16h</td>
+                    <td data-periode="aprem"> TP Électromagnétisme </td>
+                    <td data-periode="aprem"> Thermodynamique </td>
+                    <td data-periode="aprem"> Optique avancée</td>
+                    <td data-periode="aprem"> Projet scientifique </td>
+                    <td data-periode="aprem"> Langues / Communication </td>
+                </tr>
+            </tbody>
+        </table>
+        <h1>Emploi du temps - Licence 2 Physique</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Lundi</th>
+                    <th>Mardi</th>
+                    <th>Mercredi</th>
+                    <th>Jeudi</th>
+                    <th>Vendredi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>8h à 10h</td>
+                    <td data-periode="matin"> Mécanique des fluides</td>
+                    <td data-periode="matin"> Optique physique</td>
+                    <td data-periode="matin"> Électromagnétisme 2</td>
+                    <td data-periode="matin">Thermodynamique statistique </td>
+                    <td data-periode="matin">Physique quantique (introduction) </td>
+                </tr>
+                <tr>
+                    <td>10h à 12h</td>
+                    <td data-periode="matin"> TP Électronique</td>
+                    <td data-periode="matin">Mathématiques appliquées </td>
+                    <td data-periode="matin"> TP Physique moderne</td>
+                    <td data-periode="matin">Méthodes numériques </td>
+                    <td data-periode="matin"> Physique des matériaux (introduction)</td>
+                </tr>
+                <tr>
+                    <td>12h à 14h</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                </tr>
+                <tr>
+                    <td>14h–16h</td>
+                    <td data-periode="aprem">Projet expérimental</td>
+                    <td data-periode="aprem">Instrumentation de base</td>
+                    <td data-periode="aprem">Séminaires disciplinaires</td>
+                    <td data-periode="aprem"> Communication scientifique</td>
+                    <td data-periode="aprem">Stage d’observation</td>
+                </tr>
+            </tbody>
+        </table>
+        <h1>Emploi du temps - Licence 3 Physique</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Lundi</th>
+                    <th>Mardi</th>
+                    <th>Mercredi</th>
+                    <th>Jeudi</th>
+                    <th>Vendredi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>8h à 10h</td>
+                    <td data-periode="matin"> Mécanique quantique avancée</td>
+                    <td data-periode="matin"> Physique des matériaux</td>
+                    <td data-periode="matin"> Physique nucléaire</td>
+                    <td data-periode="matin">Astrophysique</td>
+                    <td data-periode="matin">Instrumentation scientifique</td>
+                </tr>
+                <tr>
+                    <td>10h à 12h</td>
+                    <td data-periode="matin"> TP Avancé</td>
+                    <td data-periode="matin">Modélisation numérique</td>
+                    <td data-periode="matin"> Physique des particules</td>
+                    <td data-periode="matin"> Optique avancée </td>
+                    <td data-periode="matin"> Projet de recherche</td>
+                </tr>
+                <tr>
+                    <td>12h à 14h</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                </tr>
+                <tr>
+                    <td>14h–16h</td>
+                    <td data-periode="aprem"> Séminaires de recherche</td>
+                    <td data-periode="aprem">Anglais technique</td>
+                    <td data-periode="aprem"> Préparation stage</td>
+                    <td data-periode="aprem"> Évaluation par projet</td>
+                    <td data-periode="aprem">Physique environnementale</td>
+                </tr>
+            </tbody>
+        </table>
+        <h1>Emploi du temps - Master Physique</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Lundi</th>
+                    <th>Mardi</th>
+                    <th>Mercredi</th>
+                    <th>Jeudi</th>
+                    <th>Vendredi</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>8h à 10h</td>
+                    <td data-periode="matin"> Théorie des champs</td>
+                    <td data-periode="matin"> Physique statistique avancée</td>
+                    <td data-periode="matin"> Relativité générale</td>
+                    <td data-periode="matin">Nanotechnologies</td>
+                    <td data-periode="matin">Métrologie avancée</td>
+                </tr>
+                <tr>
+                    <td>10h à 12h</td>
+                    <td data-periode="matin"> Calcul scientifique haute performance</td>
+                    <td data-periode="matin">Séminaires de recherche</td>
+                    <td data-periode="matin"> Projet de recherche (labo)</td>
+                    <td data-periode="matin"> Rédaction scientifique</td>
+                    <td data-periode="matin">  Valorisation de la recherche</td>
+                </tr>
+                <tr>
+                    <td>12h à 14h</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                    <td>Pause déjeuner</td>
+                </tr>
+                <tr>
+                    <td>14h–16h</td>
+                    <td data-periode="aprem"> Stage en entreprise/labo</td>
+                    <td data-periode="aprem">Présentation de colloque</td>
+                    <td data-periode="aprem"> Préparation thèse</td>
+                    <td data-periode="aprem">  Anglais de la recherche</td>
+                    <td data-periode="aprem">Éthique scientifique</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <script src="js/script.js"></script>
+<footer>
+    <div class="footer-container">
+        <div class="footer-col">
+            <div class="footer-logo">
+                <img src="image/logo.png" alt="Université Thomas Sankara">
+                <h3>Université Thomas Sankara</h3>
+            </div>
+            <p>Département de Physique<br>Excellence académique depuis 2010</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Liens rapides</h4>
+            <ul class="footer-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="Filière.html">Filières</a></li>
+                <li><a href="Enseignants.html">Enseignants</a></li>
+                <li><a href="Emploi_du_temps.html">Emploi du temps</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <div class="contact-info">
+                <p> sabdougani@gmail.com</p>
+                <p> +226 67654005</p>
+                <p> Université Thomas Sankara</p>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4>Suivez-nous</h4>
+            <div class="social-links">
+                <a href="#"> Facebook</a>
+                <a href="#"> linkeedln</a>
+                <a href="#"> Twitter</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Université Thomas Sankara - Tous droits réservés</p>
+    </div>
+</footer>
+</body>
+</html>
